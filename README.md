@@ -82,3 +82,11 @@ The [SKILL.md](SKILL.md) describes portable agent use. It does not install anyth
 Technical references: [FFprobe](https://ffmpeg.org/ffprobe.html), [FFmpeg ebur128](https://ffmpeg.org/ffmpeg-filters.html#ebur128), [silencedetect](https://ffmpeg.org/ffmpeg-filters.html#silencedetect), [astats](https://ffmpeg.org/ffmpeg-filters.html#astats). FFmpeg is an external prerequisite with its own applicable license; it is not bundled.
 
 Made for Cerebro Híbrido. Original project code is MIT licensed; no third-party assets are included.
+
+## Related open-source tools
+
+- [Cerebro Subtitle QA](https://github.com/danielconstante8-cyber/cerebro-subtitle-qa) — Check SRT/WebVTT timing and structure without editing captions.
+- [Cerebro SEO Audit](https://github.com/danielconstante8-cyber/cerebro-seo-audit) — Review canonical, hreflang and metadata in a static directory or authorized sitemap.
+- [Cerebro PDF Check](https://github.com/danielconstante8-cyber/cerebro-pdf-check) — Inspect PDF extractability and possible scans locally; no OCR.
+
+More resources for creators: [Cerebro Híbrido](https://cerebrohibrido.com/recursos/creadores/).

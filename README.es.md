@@ -66,3 +66,11 @@ python3 -m unittest discover -s tests -v
 Las pruebas generan medios temporales sintéticos y verifican el CLI real, los avisos, los errores y que el SHA-256 del original no cambia. Sin FFmpeg/FFprobe, se omiten las pruebas de integración. Verificado en Linux con Python 3.12 y FFmpeg/FFprobe 7.1.6; no probado directamente en macOS/Windows.
 
 Documentación oficial: [FFprobe](https://ffmpeg.org/ffprobe.html), [ebur128](https://ffmpeg.org/ffmpeg-filters.html#ebur128), [silencedetect](https://ffmpeg.org/ffmpeg-filters.html#silencedetect), [astats](https://ffmpeg.org/ffmpeg-filters.html#astats). FFmpeg es una dependencia externa con sus propias condiciones de licencia y no se distribuye aquí.
+
+## Herramientas de código abierto relacionadas
+
+- [Cerebro Subtitle QA](https://github.com/danielconstante8-cyber/cerebro-subtitle-qa) — Revisa estructura y tiempos de SRT/WebVTT sin modificar subtítulos.
+- [Cerebro SEO Audit](https://github.com/danielconstante8-cyber/cerebro-seo-audit) — Revisa canonical, hreflang y metadatos de un directorio estático o sitemap autorizado.
+- [Cerebro PDF Check](https://github.com/danielconstante8-cyber/cerebro-pdf-check) — Revisa texto extraíble y posibles escaneos de PDF local; no realiza OCR.
+
+Más recursos para creadores: [Cerebro Híbrido](https://cerebrohibrido.com/recursos/creadores/).
